@@ -322,16 +322,3 @@
   line-height: 1.4;
 }
 
-@media screen and (max-width: 480px) {
-    .positions-of-responsibility {
-        margin-left: 0;
-    }
-    .responsibility-header {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-    .responsibility-duration {
-        margin-left: 0;
-        margin-top: 4px;
-    }
-}

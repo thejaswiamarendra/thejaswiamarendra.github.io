@@ -34,7 +34,6 @@ html {
   background-size: cover;
   background-repeat: no-repeat;
   background-attachment: fixed;
-  /* border: 15px solid white; */
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -68,24 +67,25 @@ html {
 /* The main scrollable content box */
 .scrollable-content {
   width: 100%;
-  /* Total vertical space used by padding and border on page-section is 120 + 20 + 15 + 15 = 170px */
   max-height: calc(100vh - 170px);
   padding: 2rem;
   color: white;
   overflow-y: auto;
   background-color: rgba(0, 0, 0, 0.633);
   border-radius: 10px;
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.2); 
 }
 
 /* Custom scrollbar for the content box */
 .scrollable-content::-webkit-scrollbar {
   width: 8px;
 }
+
 .scrollable-content::-webkit-scrollbar-track {
   background: rgba(0, 0, 0, 0.2);
   border-radius: 10px;
 }
+
 .scrollable-content::-webkit-scrollbar-thumb {
   background-color: rgba(255, 255, 255, 0.5);
   border-radius: 10px;
