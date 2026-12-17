@@ -1,21 +1,15 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+import { NavLink } from 'react-router-dom';
 
 import './Navbar.css';
 
-const Navbar = () => {
-  return (
-    <div className='container'>
-      <nav>
-        <ul>
-          <li><Link to="/">Home</Link></li>
-          <li><Link to="/work">Work</Link></li>
-          <li><Link to="/personal">Personal</Link></li>
-        </ul>
-      </nav>
-    </div>
-  );
-};
+const Navbar = () => (
+  <nav className='navbar'>
+    <ul>
+      <li><NavLink to="/work">Work</NavLink></li>
+      <li><NavLink to="/personal">Personal</NavLink></li>
+    </ul>
+  </nav>
+);
 
 export default Navbar;
-

@@ -1,0 +1,64 @@
+.socials {
+  display: flex;
+  gap: 6px;
+  flex: none;
+  list-style: none;
+}
+
+.socials a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  line-height: 1.4;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.55);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.socials a:hover {
+  background-color: white;
+  color: black;
+}
+
+.socials a:focus-visible {
+  outline: 2px solid white;
+}
+
+.socials svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+/* Phones: icons only, big enough to tap */
+@media (max-width: 600px) {
+  .socials {
+    gap: 2px;
+  }
+
+  .social-handle {
+    display: none;
+  }
+
+  .socials a {
+    padding: 6px;
+  }
+
+  .socials svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+@media (max-height: 500px) and (orientation: landscape) {
+  .socials a {
+    padding: 1px 8px;
+    font-size: 11px;
+  }
+}

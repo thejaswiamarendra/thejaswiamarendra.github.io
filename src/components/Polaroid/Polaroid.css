@@ -1,0 +1,215 @@
+/* Polaroids dropped on top of each other, each at its own angle */
+.polaroid-stack {
+  position: relative;
+  height: 100%;
+}
+
+.polaroid-blank {
+  position: absolute;
+  inset: 0;
+  background: white;
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.55);
+}
+
+.polaroid-blank:nth-child(1) {
+  transform: rotate(5deg);
+}
+
+.polaroid-blank:nth-child(2) {
+  transform: rotate(-6.5deg);
+}
+
+.polaroid-blank:nth-child(3) {
+  transform: rotate(1.5deg);
+}
+
+.polaroid {
+  position: relative;
+  height: 100%;
+  background: white;
+  color: black;
+  padding: 16px 16px 0;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.polaroid-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center 28%; /* Keeps the face in view when the photo is cropped */
+}
+
+.polaroid-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #d5d2ca;
+  color: #555;
+  letter-spacing: 2px;
+}
+
+.polaroid-caption {
+  padding: 20px 4px 28px;
+  text-align: center;
+}
+
+.polaroid-caption h1 {
+  font-size: 1.6rem;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+.polaroid-caption p {
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+  line-height: 1.5;
+}
+
+/* A tilt, as if placed by hand */
+@media (min-width: 801px) {
+  .polaroid {
+    transform: rotate(-3deg);
+  }
+}
+
+/* Short desktop windows: shrink the photo so that the page still fits */
+@media (min-width: 801px) and (max-height: 770px) {
+  .polaroid-photo {
+    aspect-ratio: auto;
+    height: calc(100vh - 440px);
+    min-height: 140px;
+  }
+}
+
+@media (min-width: 801px) and (max-width: 1180px) and (max-height: 770px) {
+  .polaroid-photo {
+    height: calc(100vh - 470px);
+  }
+}
+
+@media (max-width: 800px) {
+  .polaroid-stack {
+    height: auto;
+    margin: 8px 6px;
+  }
+
+  .polaroid-blank:nth-child(1) {
+    transform: rotate(2deg);
+  }
+
+  .polaroid-blank:nth-child(2) {
+    transform: rotate(-2deg);
+  }
+
+  .polaroid-blank:nth-child(3) {
+    transform: rotate(0.8deg);
+  }
+
+  .polaroid {
+    height: auto;
+    padding: 10px 10px 0;
+  }
+
+  .polaroid-photo {
+    aspect-ratio: auto;
+    height: clamp(76px, calc(100vh - 610px), 36vh);
+    height: clamp(76px, calc(100dvh - 610px), 36vh);
+  }
+
+  .polaroid-caption {
+    padding: 10px 4px 14px;
+  }
+
+  .polaroid-caption h1 {
+    font-size: 1.3rem;
+    letter-spacing: 2px;
+    margin-bottom: 4px;
+  }
+
+  .polaroid-caption p {
+    font-size: 0.9rem;
+    line-height: 1.35;
+  }
+}
+
+@media (max-height: 500px) and (orientation: landscape) {
+  .polaroid-stack {
+    height: 100%;
+    margin: 0;
+  }
+
+  .polaroid {
+    height: 100%;
+    padding: 8px 8px 0;
+  }
+
+  .polaroid-photo {
+    aspect-ratio: auto;
+    height: calc(100vh - 205px);
+    height: calc(100dvh - 205px);
+    min-height: 80px;
+  }
+
+  .polaroid-caption {
+    padding: 6px 0 8px;
+  }
+
+  .polaroid-caption h1 {
+    font-size: 1.05rem;
+    letter-spacing: 1px;
+    margin-bottom: 2px;
+  }
+
+  .polaroid-caption p {
+    font-size: 0.75rem;
+    letter-spacing: 0;
+    line-height: 1.35;
+  }
+}
+
+/* Upright phones: photo beside the caption, to leave room for the tiles */
+@media (max-width: 600px) and (orientation: portrait) {
+  .polaroid {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .polaroid-photo {
+    flex: none;
+    width: 120px;
+    height: 140px;
+  }
+
+  .polaroid-placeholder {
+    text-align: center;
+  }
+
+  .polaroid-caption {
+    flex: 1;
+    padding: 0;
+  }
+
+  .polaroid-caption h1 {
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+  }
+
+  .polaroid-caption p {
+    font-size: 0.85rem;
+    letter-spacing: 0;
+  }
+}
+
+@media (max-width: 600px) and (max-height: 720px) and (orientation: portrait) {
+  .polaroid {
+    padding: 8px;
+  }
+
+  .polaroid-photo {
+    width: 90px;
+    height: 105px;
+  }
+}

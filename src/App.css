@@ -1,116 +1,20 @@
-@import url(https://fonts.googleapis.com/css?family=Source+Sans+Pro);
+@import url("https://fonts.googleapis.com/css?family=Source+Sans+Pro");
 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
 
 .app {
-    font-family: 'Source Sans Pro';
+  font-family: "Source Sans Pro", sans-serif;
 }
-
-.app__wrapper {
-    flex: 1;
-    width: 100%;
-    flex-direction: column;
-    padding: 4rem 2rem;
-}
-
-@media screen and (max-width: 450px) {
-    .app__wrapper {
-        padding: 4rem 1rem 2rem;
-    }
-}
-
-
-html {
-    scroll-behavior: smooth;
-    background-color: black;
-  }
-
-/* --- Common Page Layout Components --- */
-
-/* Main container for each page view */
-.page-section {
-  width: 100%;
-  min-height: 100vh;
-  background-color: black; /* Default background color */
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  padding: 50px 20px 20px;
-  box-sizing: border-box;
-  overflow: hidden;
-}
-
-.page-part {
-    padding-top: 5rem;
-}
-
-.h1-heading {
-    text-align: center;
-    /* padding-top: 2.5rem; */
-    color: white;
-    font-size: 2.5rem;
-    letter-spacing: 10px;
-    border-bottom: 2px solid rgba(255, 255, 255, 0.5);
-    text-shadow: -2px -2px 12px black, 2px 2px 12px black, -2px 2px 12px black, 2px -2px 12px black;
-}
-
-/* Wrapper for framer-motion animations */
-.content-wrapper {
-  width: 700px;
-  max-width: 700px;
-  padding-top: 50px;
-}
-
-/* The main scrollable content box */
-.scrollable-content {
-  width: 100%;
-  max-height: calc(100vh - 170px);
-  padding: 2rem;
-  color: white;
-  overflow-y: auto;
-  background-color: rgba(0, 0, 0, 0.633);
-  border-radius: 10px;
-  border: 1px solid rgba(255, 255, 255, 0.2); 
-}
-
-/* Custom scrollbar for the content box */
-.scrollable-content::-webkit-scrollbar {
-  width: 8px;
-}
-
-.scrollable-content::-webkit-scrollbar-track {
-  background: rgba(0, 0, 0, 0.2);
-  border-radius: 10px;
-}
-
-.scrollable-content::-webkit-scrollbar-thumb {
-  background-color: rgba(255, 255, 255, 0.5);
-  border-radius: 10px;
-}
-
-@media only screen and (max-width: 1000px) {
-    .content-wrapper {
-        height: 100%;
-        width: 100%;
-    }
-}
-
-.background-attribution {
-    position: fixed;
-    bottom: 15px;
-    right: 20px;
-    color: white;
-    font-size: 12px;
-    font-style: italic;
-    text-align: right;
-    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.9);
-    z-index: 1000;
-    line-height: 1.4;
-  }
-  
-  .background-attribution p {
-    margin: 0;
-  }

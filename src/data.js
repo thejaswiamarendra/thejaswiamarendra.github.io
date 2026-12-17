@@ -1,10 +1,17 @@
-import ghatInBenaras from './assets/ghatInBenaras.png';
-import kujukushimashimabara from './assets/kujukushimashimabara.png';
-import moonOverToyamaPlain from './assets/moonOverToyamaPlain.png'
-import shinobazuPondAtNight from './assets/shinobazuPondAtNight.png'
-import shirahamaEngetsuIsland from './assets/shirahamaEngetsuIsland.png'
-import tajMahalUnderMoonlight from './assets/tajMahalUnderMoonlight.png'
-import basishinjiBeach from './assets/basishinjiBeach.png'
+import ghatInBenaras from './assets/ghatInBenaras.webp';
+import kujukushimashimabara from './assets/kujukushimashimabara.webp';
+import moonOverToyamaPlain from './assets/moonOverToyamaPlain.webp'
+import shinobazuPondAtNight from './assets/shinobazuPondAtNight.webp'
+import shirahamaEngetsuIsland from './assets/shirahamaEngetsuIsland.webp'
+import tajMahalUnderMoonlight from './assets/tajMahalUnderMoonlight.webp'
+import basishinjiBeach from './assets/basishinjiBeach.webp'
+import untitledHarenDas from './assets/untitledHarenDas.webp'
+import throughThePalmTrees from './assets/throughThePalmTrees.webp'
+import langloisBridge from './assets/langloisBridge.webp'
+import redVineyard from './assets/redVineyard.webp'
+import wheatfieldWithAReaper from './assets/wheatfieldWithAReaper.webp'
+import wheatfieldWithCrows from './assets/wheatfieldWithCrows.webp'
+import mountainsAtCollioure from './assets/mountainsAtCollioure.webp'
 
 export const backgroundImages = [
     {
@@ -48,5 +55,47 @@ export const backgroundImages = [
         "src": basishinjiBeach,
         "artist": "Kawase Hasui",
         "year": "1950"
+    },
+    {
+        "title": "Untitled",
+        "src": untitledHarenDas,
+        "artist": "Haren Das",
+        "year": "1949"
+    },
+    {
+        "title": "Through the Palm Trees",
+        "src": throughThePalmTrees,
+        "artist": "Haren Das",
+        "year": "1973"
+    },
+    {
+        "title": "The Langlois Bridge",
+        "src": langloisBridge,
+        "artist": "Vincent van Gogh",
+        "year": "1888"
+    },
+    {
+        "title": "The Red Vineyard",
+        "src": redVineyard,
+        "artist": "Vincent van Gogh",
+        "year": "1888"
+    },
+    {
+        "title": "Wheatfield with a Reaper",
+        "src": wheatfieldWithAReaper,
+        "artist": "Vincent van Gogh",
+        "year": "1889"
+    },
+    {
+        "title": "Wheatfield with Crows",
+        "src": wheatfieldWithCrows,
+        "artist": "Vincent van Gogh",
+        "year": "1890"
+    },
+    {
+        "title": "Mountains at Collioure",
+        "src": mountainsAtCollioure,
+        "artist": "André Derain",
+        "year": "1905"
     }
 ];
